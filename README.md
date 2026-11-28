@@ -1,6 +1,6 @@
 <p align="center"><b>English</b> · <a href="README.ja.md">日本語</a> · <a href="LANGUAGES.md">All 108 languages</a></p>
 
-<h1 align="center">Hi, I'm AKSHRK</h1>
+<h1 align="center">Hi, I'm AKSHRK!</h1>
 
 <p align="center"><img src="https://img.shields.io/badge/CEO-ASHIKA%20Network-14497E?style=flat-square" alt="CEO, ASHIKA Network"></p>
 
