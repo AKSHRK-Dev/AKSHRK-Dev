@@ -32,5 +32,12 @@
   "contact_afk": "የAFK Network Discord",
   "contact_sab": "የSABALISU Discord",
   "mail": "ኢሜይል",
-  "welcome": "ሁሉም ነገር እንኳን ደህና መጣ!"
+  "welcome": "ሁሉም ነገር እንኳን ደህና መጣ!",
+  "avm_t": "AshikaVM: በኮንቴይነር ውስጥ የሚሠራ ሙሉ Linux",
+  "avm_p": "በጨዋታ ፓነል ኮንቴይነር ውስጥ Ubuntu፣ Debian፣ Alpine እና ከ20 በላይ ሌሎች Linux ሲስተሞችን እንደ root ያስኬዳል፣ ያለ KVM። የASHIKA Network VPS ዕቅዶች በዚሁ ላይ ይሠራሉ።",
+  "avm_points": [
+    "**ከ20 በላይ Linux**: ከፓነሉ ይጫኑ ወይም ይቀይሩ",
+    "**SSH፣ systemctl እና ዴስክቶፕ**: Xfce በVNC፣ በቀጥታ በአሳሹ ውስጥ",
+    "**ሳያቆሙ ምትኬ**፣ እና ለሚጨምሯቸው ተጠቃሚዎች sudo"
+  ]
 }
