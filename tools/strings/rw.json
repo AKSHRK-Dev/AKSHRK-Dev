@@ -32,5 +32,12 @@
   "contact_afk": "Discord ya AFK Network",
   "contact_sab": "Discord ya SABALISU",
   "mail": "Imeyili",
-  "welcome": "Byose birakaze!"
+  "welcome": "Byose birakaze!",
+  "avm_t": "AshikaVM: Linux yuzuye iri muri container",
+  "avm_p": "Ikoresha Ubuntu, Debian, Alpine n'izindi sisitemu za Linux zirenga 20 nka root muri container y'urubuga rw'imikino, nta KVM. Ni yo shingiro ry'ibiciro bya VPS bya ASHIKA Network.",
+  "avm_points": [
+    "**Linux zirenga 20**: shyiramo cyangwa uhindure uhereye ku rubuga",
+    "**SSH, systemctl na desktop**: Xfce ikoresheje VNC, muri mushakisha",
+    "**Kubika kopi nta guhagarika**, na sudo ku bakoresha wongeyeho"
+  ]
 }
