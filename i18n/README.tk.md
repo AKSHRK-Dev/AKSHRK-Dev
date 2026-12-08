@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ Minecraft 26.3 üçin Folia esasyndaky açyk çeşmeli serwer. **Storia Cluster*
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: konteýneriň içindäki doly Linux
+
+Oýun paneliniň konteýneriniň içinde Ubuntu, Debian, Alpine we ýene 20-den gowrak Linux ulgamyny root hökmünde işledýär, KVM gerek däl. ASHIKA Network-yň VPS meýilnamalary şoňa esaslanýar.
+
+- **20-den gowrak Linux**: panelden gurnamak ýa-da çalyşmak
+- **SSH, systemctl we iş stoly**: VNC arkaly Xfce, göni brauzerde
+- **Durmazdan ätiýaçlyk nusga**, goşan ulanyjylaryňyz üçin sudo
+
+| | |
+|---|---|
+| Çeşme kody | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>

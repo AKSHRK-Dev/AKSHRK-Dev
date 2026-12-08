@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Poçta",
-  "welcome": "Islendik zat hoş geldiňiz!"
+  "welcome": "Islendik zat hoş geldiňiz!",
+  "avm_t": "AshikaVM: konteýneriň içindäki doly Linux",
+  "avm_p": "Oýun paneliniň konteýneriniň içinde Ubuntu, Debian, Alpine we ýene 20-den gowrak Linux ulgamyny root hökmünde işledýär, KVM gerek däl. ASHIKA Network-yň VPS meýilnamalary şoňa esaslanýar.",
+  "avm_points": [
+    "**20-den gowrak Linux**: panelden gurnamak ýa-da çalyşmak",
+    "**SSH, systemctl we iş stoly**: VNC arkaly Xfce, göni brauzerde",
+    "**Durmazdan ätiýaçlyk nusga**, goşan ulanyjylaryňyz üçin sudo"
+  ]
 }
