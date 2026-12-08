@@ -32,5 +32,12 @@
   "contact_afk": "Discord di AFK Network",
   "contact_sab": "Discord di SABALISU",
   "mail": "Email",
-  "welcome": "Tudu kuza é bénvindu!"
+  "welcome": "Tudu kuza é bénvindu!",
+  "avm_t": "AshikaVM: un Linux kompletu dentu di un kontentor",
+  "avm_p": "E ta roda Ubuntu, Debian, Alpine i más di 20 otu sistema Linux sima root dentu di kontentor di un painel di jogu, sen KVM. É basi di planus VPS di ASHIKA Network.",
+  "avm_points": [
+    "**Más di 20 sistema Linux**: instala ô troka na painel",
+    "**SSH, systemctl i un desktop**: Xfce pa VNC, diretu na browser",
+    "**Backup sen para**, i sudo pa utilizadoris ki bu djunta"
+  ]
 }
