@@ -32,5 +32,12 @@
   "contact_afk": "AFK Networki Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "E-post",
-  "welcome": "Kõik on teretulnud!"
+  "welcome": "Kõik on teretulnud!",
+  "avm_t": "AshikaVM: terve Linux konteineri sees",
+  "avm_p": "Käitab Ubuntut, Debiani, Alpine'i ja üle 20 muu Linuxi süsteemi root-õigustes mängupaneeli konteineris, ilma KVM-ita. Selle peal töötavad ASHIKA Networki VPS-paketid.",
+  "avm_points": [
+    "**Üle 20 Linuxi süsteemi**: paigalda või vaheta paneelist",
+    "**SSH, systemctl ja töölaud**: Xfce üle VNC, otse brauseris",
+    "**Varukoopiad peatamata** ja sudo lisatud kasutajatele"
+  ]
 }
