@@ -32,5 +32,12 @@
   "contact_afk": "Discord blong AFK Network",
   "contact_sab": "Discord blong SABALISU",
   "mail": "Imel",
-  "welcome": "Evri samting i welkam!"
+  "welcome": "Evri samting i welkam!",
+  "avm_t": "AshikaVM: wan fulwan Linux insaed long wan container",
+  "avm_p": "Hem i ronem Ubuntu, Debian, Alpine mo moa long 20 narafala Linux olsem root insaed long container blong wan game panel, i no nidim KVM. Hemia nao i stap andanit long ol VPS plan blong ASHIKA Network.",
+  "avm_points": [
+    "**Moa long 20 Linux**: instolem o jenisim long panel",
+    "**SSH, systemctl mo wan desktop**: Xfce tru long VNC, stret long browser",
+    "**Bakap we i no stopem**, mo sudo blong ol yusa we yu ademap"
+  ]
 }
