@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Email",
-  "welcome": "Mauri n bwaai ni kabane!"
+  "welcome": "Mauri n bwaai ni kabane!",
+  "avm_t": "AshikaVM: te Linux ae bon tabwakina inanon te container",
+  "avm_p": "E kamakuria Ubuntu, Debian, Alpine ao bwaai ni Linux tabeua riki ake a raka i nanon 20 n aron te root inanon te container n te game panel, n akea te KVM. Aio te bwaai are e kamakuri VPS plan ake a riki mai iroun ASHIKA Network.",
+  "avm_points": [
+    "**Linux ake a raka i nanon 20**: kateia ke bita man te panel",
+    "**SSH, systemctl ao te desktop**: Xfce n te VNC, n te browser naba",
+    "**Backup n akea te katoka**, ao te sudo ibukiia taan kamanena ake ko kaota"
+  ]
 }
