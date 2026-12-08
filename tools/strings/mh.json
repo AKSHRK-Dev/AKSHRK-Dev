@@ -32,5 +32,12 @@
   "contact_afk": "Discord eo an AFK Network",
   "contact_sab": "Discord eo an SABALISU",
   "mail": "Email",
-  "welcome": "Aolep men rej ruwaj!"
+  "welcome": "Aolep men rej ruwaj!",
+  "avm_t": "AshikaVM: juon Linux eaorōk ilowaan juon container",
+  "avm_p": "Ej kōjerbal Ubuntu, Debian, Alpine im elōñ jān 20 bar Linux āinwōt root ilowaan container eo an juon game panel, ejjeļọk KVM. Men in ej loļjiin VPS plan ko an ASHIKA Network.",
+  "avm_points": [
+    "**Elōñ jān 20 Linux**: kōjerbal ak oktak jān panel eo",
+    "**SSH, systemctl im juon desktop**: Xfce ilo VNC, ilo browser eo wōt",
+    "**Backup ejjeļọk kabōjrak**, im sudo ñan ri-kōjerbal ro kwōj kōbatbate"
+  ]
 }
