@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Email",
-  "welcome": "Ekamawir omo!"
+  "welcome": "Ekamawir omo!",
+  "avm_t": "AshikaVM: Linux ewak inimin container",
+  "avm_p": "E rabwa Ubuntu, Debian, Alpine me Linux ebon ijoganeiy 20 bwe root inimin container ngabuen game panel, eko KVM. Ngaiya aron VPS plan ngabuen ASHIKA Network.",
+  "avm_points": [
+    "**Linux ijoganeiy 20**: install ka bita ion panel",
+    "**SSH, systemctl me desktop**: Xfce eaket VNC, inimin browser",
+    "**Backup eko ken karuak**, me sudo bwe ekawen ebon wo ekarem"
+  ]
 }
