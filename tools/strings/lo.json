@@ -32,5 +32,12 @@
   "contact_afk": "Discord ຂອງ AFK Network",
   "contact_sab": "Discord ຂອງ SABALISU",
   "mail": "ອີເມວ",
-  "welcome": "ຍິນດີຕ້ອນຮັບທຸກຢ່າງ!"
+  "welcome": "ຍິນດີຕ້ອນຮັບທຸກຢ່າງ!",
+  "avm_t": "AshikaVM: Linux ທັງລະບົບ ໃນຄອນເທນເນີ",
+  "avm_p": "ແລ່ນ Ubuntu, Debian, Alpine ແລະ Linux ອື່ນໆ ຫຼາຍກວ່າ 20 ແບບ ດ້ວຍສິດ root ໃນຄອນເທນເນີຂອງ game panel ໂດຍບໍ່ຕ້ອງໃຊ້ KVM. ນີ້ຄືພື້ນຖານຂອງແຜນ VPS ຂອງ ASHIKA Network.",
+  "avm_points": [
+    "**Linux ຫຼາຍກວ່າ 20 ແບບ**: ຕິດຕັ້ງ ຫຼື ປ່ຽນຈາກ panel",
+    "**SSH, systemctl ແລະ desktop**: Xfce ຜ່ານ VNC ໃນບຣາວເຊີໄດ້ທັນທີ",
+    "**ສຳຮອງຂໍ້ມູນໂດຍບໍ່ຕ້ອງຢຸດ**, ແລະ sudo ສຳລັບຜູ້ໃຊ້ທີ່ທ່ານເພີ່ມ"
+  ]
 }
