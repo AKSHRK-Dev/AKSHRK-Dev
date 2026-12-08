@@ -32,5 +32,12 @@
   "contact_afk": "Discord-и AFK Network",
   "contact_sab": "Discord-и SABALISU",
   "mail": "Почта",
-  "welcome": "Ҳама чиз хуш омадед!"
+  "welcome": "Ҳама чиз хуш омадед!",
+  "avm_t": "AshikaVM: Linux-и пурра дар дохили контейнер",
+  "avm_p": "Дар дохили контейнери панели бозӣ Ubuntu, Debian, Alpine ва зиёда аз 20 системаи дигари Linux-ро бо ҳуқуқи root иҷро мекунад, бе KVM. Нақшаҳои VPS-и ASHIKA Network ба ин асос ёфтаанд.",
+  "avm_points": [
+    "**Зиёда аз 20 Linux**: аз панел насб ё иваз кунед",
+    "**SSH, systemctl ва мизи корӣ**: Xfce тавассути VNC, рост дар браузер",
+    "**Нусхаи эҳтиётӣ бе қатъ**, ва sudo барои корбарони иловакардаатон"
+  ]
 }
