@@ -32,5 +32,12 @@
   "contact_afk": "Discord an'ny AFK Network",
   "contact_sab": "Discord an'ny SABALISU",
   "mail": "Mailaka",
-  "welcome": "Raisina tsara ny zavatra rehetra!"
+  "welcome": "Raisina tsara ny zavatra rehetra!",
+  "avm_t": "AshikaVM: Linux feno ao anatin'ny container",
+  "avm_p": "Mampandeha Ubuntu, Debian, Alpine sy rafitra Linux maherin'ny 20 hafa ho root ao anatin'ny container-n'ny panel lalao izy, tsy mila KVM. Io no fototry ny drafitra VPS an'i ASHIKA Network.",
+  "avm_points": [
+    "**Linux maherin'ny 20**: apetraho na ovay avy amin'ny panel",
+    "**SSH, systemctl ary desktop**: Xfce amin'ny VNC, mivantana ao amin'ny navigateur",
+    "**Tahiry tsy mampijanona**, ary sudo ho an'ireo mpampiasa ampianao"
+  ]
 }
