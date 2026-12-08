@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network se Discord",
   "contact_sab": "SABALISU se Discord",
   "mail": "E-pos",
-  "welcome": "Enigiets is welkom!"
+  "welcome": "Enigiets is welkom!",
+  "avm_t": "AshikaVM: ’n hele Linux binne ’n houer",
+  "avm_p": "Laat Ubuntu, Debian, Alpine en meer as 20 ander Linux-stelsels as root binne die houer van ’n speletjiepaneel loop, sonder KVM. Dit dryf die VPS-planne van ASHIKA Network.",
+  "avm_points": [
+    "**Meer as 20 Linux-stelsels**: installeer of ruil vanuit die paneel",
+    "**SSH, systemctl en ’n werkskerm**: Xfce oor VNC, reg in die blaaier",
+    "**Rugsteun sonder om te stop**, en sudo vir die gebruikers wat jy byvoeg"
+  ]
 }
