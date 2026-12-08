@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "E-mail",
-  "welcome": "Vítané je čokoľvek!"
+  "welcome": "Vítané je čokoľvek!",
+  "avm_t": "AshikaVM: celý Linux vnútri kontajnera",
+  "avm_p": "Spúšťa Ubuntu, Debian, Alpine a viac ako 20 ďalších systémov Linux ako root vnútri kontajnera herného panela, bez KVM. Bežia na ňom VPS tarify ASHIKA Network.",
+  "avm_points": [
+    "**Viac ako 20 systémov Linux**: inštalácia alebo výmena priamo z panela",
+    "**SSH, systemctl a pracovná plocha**: Xfce cez VNC, priamo v prehliadači",
+    "**Zálohy bez zastavenia** a sudo pre používateľov, ktorých pridáte"
+  ]
 }
