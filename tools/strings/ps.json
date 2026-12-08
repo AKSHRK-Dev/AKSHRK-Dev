@@ -32,5 +32,12 @@
   "contact_afk": "د AFK Network Discord",
   "contact_sab": "د SABALISU Discord",
   "mail": "برېښنالیک",
-  "welcome": "هر څه ښه راغلاست دي!"
+  "welcome": "هر څه ښه راغلاست دي!",
+  "avm_t": "AshikaVM: د کانټېنر دننه بشپړ Linux",
+  "avm_p": "د لوبو پینل په کانټېنر کې Ubuntu، Debian، Alpine او له ۲۰ څخه زیات نور Linux سیسټمونه د root په توګه چلوي، پرته له KVM. د ASHIKA Network د VPS پلانونه پر همدې ولاړ دي.",
+  "avm_points": [
+    "**له ۲۰ څخه زیات Linux**: له پینل څخه یې نصب یا بدل کړئ",
+    "**SSH، systemctl او ډیسکټاپ**: د VNC له لارې Xfce، مستقیم په براوزر کې",
+    "**بې له درولو بیک اپ**، او ستاسو د اضافه شویو کاروونکو لپاره sudo"
+  ]
 }
