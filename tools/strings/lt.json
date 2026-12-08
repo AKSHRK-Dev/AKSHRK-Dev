@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "El. paštas",
-  "welcome": "Laukiama visko!"
+  "welcome": "Laukiama visko!",
+  "avm_t": "AshikaVM: visas Linux konteinerio viduje",
+  "avm_p": "Paleidžia Ubuntu, Debian, Alpine ir daugiau nei 20 kitų Linux sistemų kaip root žaidimų skydelio konteineryje, be KVM. Ant jo veikia ASHIKA Network VPS planai.",
+  "avm_points": [
+    "**Daugiau nei 20 Linux sistemų**: įdiekite arba pakeiskite iš skydelio",
+    "**SSH, systemctl ir darbalaukis**: Xfce per VNC, tiesiai naršyklėje",
+    "**Atsarginės kopijos nestabdant** ir sudo pridėtiems naudotojams"
+  ]
 }
