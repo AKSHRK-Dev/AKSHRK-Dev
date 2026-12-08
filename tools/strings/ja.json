@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network の Discord",
   "contact_sab": "SABALISU の Discord",
   "mail": "MAIL",
-  "welcome": "なんでも歓迎です！"
+  "welcome": "なんでも歓迎です！",
+  "avm_t": "AshikaVM — コンテナの中で動く、まるごとの Linux",
+  "avm_p": "ゲームパネルのコンテナの中で、Ubuntu・Debian・Alpine など20種類以上の Linux を root として動かせます。KVM はいりません。ASHIKA Network の VPS で使っています。",
+  "avm_points": [
+    "**20種類以上の Linux**：パネルから入れる・切り替える",
+    "**SSH・systemctl・デスクトップ**：Xfce を VNC で、ブラウザからそのまま",
+    "**止めずにバックアップ**、追加したユーザーの sudo も"
+  ]
 }
