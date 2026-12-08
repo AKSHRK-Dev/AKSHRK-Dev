@@ -32,5 +32,12 @@
   "contact_afk": "خادم Discord الخاص بـ AFK Network",
   "contact_sab": "خادم Discord الخاص بـ SABALISU",
   "mail": "البريد",
-  "welcome": "كل شيء مرحَّب به!"
+  "welcome": "كل شيء مرحَّب به!",
+  "avm_t": "AshikaVM: نظام Linux كامل داخل حاوية",
+  "avm_p": "يشغّل Ubuntu وDebian وAlpine وأكثر من 20 نظام Linux آخر بصلاحيات root داخل حاوية لوحة الألعاب، دون KVM. وعليه تعمل خطط VPS في ASHIKA Network.",
+  "avm_points": [
+    "**أكثر من 20 نظام Linux**: ثبّت أو بدّل من اللوحة",
+    "**SSH وsystemctl وسطح مكتب**: Xfce عبر VNC، مباشرة في المتصفح",
+    "**نسخ احتياطي دون إيقاف**، وsudo للمستخدمين الذين تضيفهم"
+  ]
 }
