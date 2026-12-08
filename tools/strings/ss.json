@@ -32,5 +32,12 @@
   "contact_afk": "I-Discord ye-AFK Network",
   "contact_sab": "I-Discord ye-SABALISU",
   "mail": "I-imeyili",
-  "welcome": "Konkhe kwemukelekile!"
+  "welcome": "Konkhe kwemukelekile!",
+  "avm_t": "AshikaVM: i-Linux lephelele ngekhatsi kwe-container",
+  "avm_p": "Isebentisa Ubuntu, Debian, Alpine kanye nalamanye emasistimu e-Linux langetulu kwa-20 njenge-root ngekhatsi kwe-container ye-game panel, ngaphandle kwe-KVM. Ngiso sisekelo setinhlelo te-VPS te-ASHIKA Network.",
+  "avm_points": [
+    "**Ema-Linux langetulu kwa-20**: faka noma ushintje kusuka ku-panel",
+    "**SSH, systemctl kanye ne-desktop**: Xfce nge-VNC, khona ku-browser",
+    "**Kulondvolota ngaphandle kwekumisa**, kanye ne-sudo yalabasebentisi lobangeta"
+  ]
 }
