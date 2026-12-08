@@ -32,5 +32,12 @@
   "contact_afk": "Discord ta' AFK Network",
   "contact_sab": "Discord ta' SABALISU",
   "mail": "Email",
-  "welcome": "Kollox milqugħ!"
+  "welcome": "Kollox milqugħ!",
+  "avm_t": "AshikaVM: Linux sħiħ ġewwa container",
+  "avm_p": "Iħaddem Ubuntu, Debian, Alpine u aktar minn 20 sistema Linux oħra bħala root ġewwa l-container ta’ panel tal-logħob, mingħajr KVM. Fuqu jaħdmu l-pjanijiet VPS ta’ ASHIKA Network.",
+  "avm_points": [
+    "**Aktar minn 20 sistema Linux**: installa jew ibdel mill-panel",
+    "**SSH, systemctl u desktop**: Xfce permezz ta’ VNC, dritt fil-browser",
+    "**Backups mingħajr ma tieqaf**, u sudo għall-utenti li żżid"
+  ]
 }
