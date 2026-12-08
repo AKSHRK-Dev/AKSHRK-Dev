@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network sin Discord",
   "contact_sab": "SABALISU sin Discord",
   "mail": "E-post",
-  "welcome": "Alt er velkomment!"
+  "welcome": "Alt er velkomment!",
+  "avm_t": "AshikaVM: et helt Linux inne i en container",
+  "avm_p": "Kjører Ubuntu, Debian, Alpine og over 20 andre Linux-systemer som root i en container i et spillpanel, uten KVM. VPS-planene til ASHIKA Network kjører på dette.",
+  "avm_points": [
+    "**Over 20 Linux-systemer**: installer eller bytt fra panelet",
+    "**SSH, systemctl og skrivebord**: Xfce over VNC, rett i nettleseren",
+    "**Sikkerhetskopier uten stans**, og sudo for brukere du legger til"
+  ]
 }
