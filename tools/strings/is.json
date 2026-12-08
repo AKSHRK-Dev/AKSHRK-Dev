@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Netfang",
-  "welcome": "Allt er velkomið!"
+  "welcome": "Allt er velkomið!",
+  "avm_t": "AshikaVM: heilt Linux inni í gámi",
+  "avm_p": "Keyrir Ubuntu, Debian, Alpine og yfir 20 önnur Linux-kerfi sem root inni í gámi leikjastjórnborðs, án KVM. VPS-áskriftir ASHIKA Network keyra á þessu.",
+  "avm_points": [
+    "**Yfir 20 Linux-kerfi**: settu upp eða skiptu úr stjórnborðinu",
+    "**SSH, systemctl og skjáborð**: Xfce yfir VNC, beint í vafranum",
+    "**Afrit án þess að stöðva** og sudo fyrir notendur sem þú bætir við"
+  ]
 }
