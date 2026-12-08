@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Email",
-  "welcome": "Rokui a ungil el bsecheklel!"
+  "welcome": "Rokui a ungil el bsecheklel!",
+  "avm_t": "AshikaVM: a ungil el Linux er a chelsel a container",
+  "avm_p": "Ngmuchais er a Ubuntu, Debian, Alpine me a betok er a 20 el kldachelbai er a Linux el root er a chelsel a container er a game panel, el diak a KVM. Tia a urrebet er a VPS plan er a ASHIKA Network.",
+  "avm_points": [
+    "**Betok er a 20 el Linux**: mo install me a lmuut er a panel",
+    "**SSH, systemctl me a desktop**: Xfce er a VNC, el kmal er a browser",
+    "**Backup el diak lebekeu**, me a sudo el kirel a rechad el mo lmuut"
+  ]
 }
