@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Почта",
-  "welcome": "Баары кабыл алынат!"
+  "welcome": "Баары кабыл алынат!",
+  "avm_t": "AshikaVM: контейнердин ичиндеги толук Linux",
+  "avm_p": "Оюн панелинин контейнеринде Ubuntu, Debian, Alpine жана дагы 20дан ашык Linux системасын root катары иштетет, KVM керек эмес. ASHIKA Network VPS тарифтери ушуга негизделген.",
+  "avm_points": [
+    "**20дан ашык Linux**: панелден орнотуу же алмаштыруу",
+    "**SSH, systemctl жана иш столу**: VNC аркылуу Xfce, түз эле браузерде",
+    "**Токтотпой камдык көчүрмө**, кошкон колдонуучуларга sudo"
+  ]
 }
