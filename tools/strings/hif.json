@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network ke Discord",
   "contact_sab": "SABALISU ke Discord",
   "mail": "Email",
-  "welcome": "Sab kuch ke swaagat hai!"
+  "welcome": "Sab kuch ke swaagat hai!",
+  "avm_t": "AshikaVM: container ke andar pura Linux",
+  "avm_p": "Game panel ke container ke andar Ubuntu, Debian, Alpine aur 20 se jyada Linux ke root ke rup me chalaawe hai, KVM ke bina. ASHIKA Network ke VPS plan isi pe chale hai.",
+  "avm_points": [
+    "**20 se jyada Linux**: panel se install karo ya badlo",
+    "**SSH, systemctl aur desktop**: VNC pe Xfce, sidha browser me",
+    "**Bina roke backup**, aur jodaa gaya user ke liye sudo"
+  ]
 }
