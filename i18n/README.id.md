@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ Fork sumber terbuka dari Folia untuk Minecraft 26.3. Dengan **Storia Cluster**, 
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: Linux utuh di dalam container
+
+Menjalankan Ubuntu, Debian, Alpine, dan lebih dari 20 sistem Linux lain sebagai root di dalam container panel game, tanpa KVM. Inilah dasar paket VPS ASHIKA Network.
+
+- **Lebih dari 20 sistem Linux**: pasang atau ganti dari panel
+- **SSH, systemctl, dan desktop**: Xfce lewat VNC, langsung di browser
+- **Cadangan tanpa berhenti**, dan sudo untuk pengguna yang Anda tambahkan
+
+| | |
+|---|---|
+| Kode sumber | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>

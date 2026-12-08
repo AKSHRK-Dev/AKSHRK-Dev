@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Email",
-  "welcome": "Apa pun diterima!"
+  "welcome": "Apa pun diterima!",
+  "avm_t": "AshikaVM: Linux utuh di dalam container",
+  "avm_p": "Menjalankan Ubuntu, Debian, Alpine, dan lebih dari 20 sistem Linux lain sebagai root di dalam container panel game, tanpa KVM. Inilah dasar paket VPS ASHIKA Network.",
+  "avm_points": [
+    "**Lebih dari 20 sistem Linux**: pasang atau ganti dari panel",
+    "**SSH, systemctl, dan desktop**: Xfce lewat VNC, langsung di browser",
+    "**Cadangan tanpa berhenti**, dan sudo untuk pengguna yang Anda tambahkan"
+  ]
 }
