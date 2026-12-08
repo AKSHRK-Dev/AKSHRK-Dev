@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network 的 Discord",
   "contact_sab": "SABALISU 的 Discord",
   "mail": "信箱",
-  "welcome": "什麼都歡迎！"
+  "welcome": "什麼都歡迎！",
+  "avm_t": "AshikaVM：在容器裡執行的完整 Linux",
+  "avm_p": "在遊戲面板的容器中，以 root 身分執行 Ubuntu、Debian、Alpine 等 20 多種 Linux，不需要 KVM。ASHIKA Network 的 VPS 就在使用它。",
+  "avm_points": [
+    "**20 多種 Linux**：在面板上安裝或切換",
+    "**SSH、systemctl 與桌面**：透過 VNC 使用 Xfce，直接在瀏覽器中開啟",
+    "**不必停機的備份**，新增的使用者也能用 sudo"
+  ]
 }
