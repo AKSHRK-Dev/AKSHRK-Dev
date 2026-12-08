@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ Folia-ზე დაფუძნებული ღია კოდის სე�
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: სრული Linux კონტეინერის შიგნით
+
+თამაშის პანელის კონტეინერში root-ის უფლებით უშვებს Ubuntu-ს, Debian-ს, Alpine-ს და 20-ზე მეტ სხვა Linux სისტემას, KVM-ის გარეშე. ASHIKA Network-ის VPS გეგმები სწორედ ამაზე მუშაობს.
+
+- **20-ზე მეტი Linux**: დააყენეთ ან შეცვალეთ პანელიდან
+- **SSH, systemctl და სამუშაო მაგიდა**: Xfce VNC-ით, პირდაპირ ბრაუზერში
+- **სარეზერვო ასლი გაჩერების გარეშე** და sudo დამატებული მომხმარებლებისთვის
+
+| | |
+|---|---|
+| წყაროს კოდი | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>
