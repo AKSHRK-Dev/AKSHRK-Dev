@@ -32,5 +32,12 @@
   "contact_afk": "Discord d'AFK Network",
   "contact_sab": "Discord de SABALISU",
   "mail": "Correu",
-  "welcome": "Tot és benvingut!"
+  "welcome": "Tot és benvingut!",
+  "avm_t": "AshikaVM: un Linux sencer dins d’un contenidor",
+  "avm_p": "Executa Ubuntu, Debian, Alpine i més de 20 sistemes Linux com a root dins del contenidor d’un tauler de jocs, sense KVM. És la base dels plans VPS d’ASHIKA Network.",
+  "avm_points": [
+    "**Més de 20 sistemes Linux**: instal·la’ls o canvia’ls des del tauler",
+    "**SSH, systemctl i escriptori**: Xfce per VNC, directament al navegador",
+    "**Còpies de seguretat sense aturar-lo**, i sudo per als usuaris que afegeixis"
+  ]
 }
