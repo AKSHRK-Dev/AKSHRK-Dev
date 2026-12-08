@@ -41,6 +41,33 @@ def readme(code, n):
     rtl = LANGS[code][3]
     up = "../" if "/" in path_of(code) else ""
     bullets = lambda items: "\n".join(f"- {x}" for x in items)
+    # AshikaVM: shown only for languages that already have its text (added one language at a time)
+    avm_badge = (
+        '\n  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>'
+        if "avm_t" in s
+        else ""
+    )
+    avm_section = (
+        f"""### {s['avm_t']}
+
+{s['avm_p']}
+
+{bullets(s['avm_points'])}
+
+| | |
+|---|---|
+| {s['source']} | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
+</p>
+
+<br>
+
+"""
+        if "avm_t" in s
+        else ""
+    )
     body = f"""<h1 align="center">{s['hi']}</h1>
 
 <p align="center"><img src="https://img.shields.io/badge/CEO-ASHIKA%20Network-14497E?style=flat-square" alt="CEO, ASHIKA Network"></p>
@@ -53,7 +80,7 @@ def readme(code, n):
   <a href="https://ashikanw.com"><img src="https://img.shields.io/badge/ASHIKA%20Network-ashikanw.com-E63E3E?style=for-the-badge" alt="ASHIKA Network"></a>
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
-  <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>{avm_badge}
 </p>
 
 ---
@@ -112,7 +139,7 @@ def readme(code, n):
 
 <br>
 
-### {s['url_t']}
+{avm_section}### {s['url_t']}
 
 {s['url_p']}
 
@@ -139,7 +166,7 @@ def readme(code, n):
 
 - {s['contact_afk']}: https://discord.gg/q8TbzdRfsV
 - {s['contact_sab']}: https://discord.gg/KucQxEsJtr
-- {s['mail']}: admin@minecrafts.jp
+- {s['mail']}: {s.get('mail_addr', 'admin@minecrafts.jp')}
 
 <p align="center">
   <sub>{s['welcome']}</sub>
