@@ -32,5 +32,12 @@
   "contact_afk": "Discorda AFK Network",
   "contact_sab": "Discorda SABALISU",
   "mail": "E-name",
-  "welcome": "Her tişt bi xêr hatî!"
+  "welcome": "Her tişt bi xêr hatî!",
+  "avm_t": "AshikaVM: Linuxeke tevahî di nava konteynerekê de",
+  "avm_p": "Ubuntu, Debian, Alpine û zêdetirî 20 pergalên din ên Linux wek root di nava konteynera panela lîstikê de dixebitîne, bê KVM. Planên VPS yên ASHIKA Network li ser vê dixebitin.",
+  "avm_points": [
+    "**Zêdetirî 20 Linux**: ji panelê saz bike an biguherîne",
+    "**SSH, systemctl û sermasê**: Xfce bi VNC, rasterast di gerokê de",
+    "**Paşekeftin bêyî rawestandinê**, û sudo ji bo bikarhênerên ku tu lê zêde dikî"
+  ]
 }
