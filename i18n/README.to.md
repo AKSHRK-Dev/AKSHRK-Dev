@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ Ko ha fork open-source ʻo Folia ki he Minecraft 26.3. ʻI he **Storia Cluster**
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: ko ha Linux kakato 'i loto 'i ha container
+
+'Oku ne fakalele 'a e Ubuntu, Debian, Alpine mo e ngaahi Linux kehe 'oku laka hake 'i he 20 'o hangē ko e root 'i loto 'i he container 'o ha game panel, 'o 'ikai ha KVM. Ko e makatu'unga ia 'o e ngaahi palani VPS 'a e ASHIKA Network.
+
+- **Laka hake 'i he Linux 'e 20**: fokotu'u pe fetongi mei he panel
+- **SSH, systemctl mo ha desktop**: Xfce 'i he VNC, hangatonu 'i he browser
+- **Backup ta'e ta'ofi**, mo e sudo ki he kakai 'okú ke tānaki
+
+| | |
+|---|---|
+| Source code | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>

@@ -32,5 +32,12 @@
   "contact_afk": "Discord ʻo AFK Network",
   "contact_sab": "Discord ʻo SABALISU",
   "mail": "ʻĪmeili",
-  "welcome": "ʻOku talitali lelei ʻa e meʻa kotoa pē!"
+  "welcome": "ʻOku talitali lelei ʻa e meʻa kotoa pē!",
+  "avm_t": "AshikaVM: ko ha Linux kakato 'i loto 'i ha container",
+  "avm_p": "'Oku ne fakalele 'a e Ubuntu, Debian, Alpine mo e ngaahi Linux kehe 'oku laka hake 'i he 20 'o hangē ko e root 'i loto 'i he container 'o ha game panel, 'o 'ikai ha KVM. Ko e makatu'unga ia 'o e ngaahi palani VPS 'a e ASHIKA Network.",
+  "avm_points": [
+    "**Laka hake 'i he Linux 'e 20**: fokotu'u pe fetongi mei he panel",
+    "**SSH, systemctl mo ha desktop**: Xfce 'i he VNC, hangatonu 'i he browser",
+    "**Backup ta'e ta'ofi**, mo e sudo ki he kakai 'okú ke tānaki"
+  ]
 }
