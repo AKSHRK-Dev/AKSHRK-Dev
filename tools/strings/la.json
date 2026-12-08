@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Epistula electronica",
-  "welcome": "Omnia grata sunt!"
+  "welcome": "Omnia grata sunt!",
+  "avm_t": "AshikaVM: Linux integrum intra continens",
+  "avm_p": "Ubuntu, Debian, Alpine et plus quam viginti alia systemata Linux ut root intra continens tabulae ludorum currit, sine KVM. Hoc fundamentum est consiliorum VPS ASHIKA Network.",
+  "avm_points": [
+    "**Plus quam XX systemata Linux**: ex tabula instituere vel mutare",
+    "**SSH, systemctl et mensa operis**: Xfce per VNC, recta in navigatro",
+    "**Exemplaria tutelae sine intermissione**, et sudo usoribus quos addis"
+  ]
 }
