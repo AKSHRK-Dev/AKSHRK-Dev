@@ -32,5 +32,12 @@
   "contact_afk": "Discord dad AFK Network",
   "contact_sab": "Discord da SABALISU",
   "mail": "E-mail",
-  "welcome": "Tut è bainvegnì!"
+  "welcome": "Tut è bainvegnì!",
+  "avm_t": "AshikaVM: in Linux cumplet en in container",
+  "avm_p": "Lascha currer Ubuntu, Debian, Alpine e passa 20 auters sistems Linux sco root en il container d’in panel da gieus, senza KVM. Sin quai sa basan ils plans VPS dad ASHIKA Network.",
+  "avm_points": [
+    "**Passa 20 sistems Linux**: installar u midar dal panel",
+    "**SSH, systemctl ed in desktop**: Xfce via VNC, directamain en il navigatur",
+    "**Copias da segirezza senza fermar**, e sudo per ils utilisaders che Vus agiuntais"
+  ]
 }
