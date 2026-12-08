@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "E-mail",
-  "welcome": "Bármit szívesen fogadok!"
+  "welcome": "Bármit szívesen fogadok!",
+  "avm_t": "AshikaVM: teljes Linux egy konténerben",
+  "avm_p": "Ubuntut, Debiant, Alpine-t és több mint 20 további Linux rendszert futtat rootként egy játékpanel konténerében, KVM nélkül. Erre épülnek az ASHIKA Network VPS csomagjai.",
+  "avm_points": [
+    "**Több mint 20 Linux rendszer**: telepítés vagy csere a panelről",
+    "**SSH, systemctl és asztal**: Xfce VNC-n keresztül, közvetlenül a böngészőben",
+    "**Mentés leállítás nélkül**, és sudo a hozzáadott felhasználóknak"
+  ]
 }
