@@ -32,5 +32,12 @@
   "contact_afk": "Discord o AFK Network",
   "contact_sab": "Discord o SABALISU",
   "mail": "Imeli",
-  "welcome": "Ua talia mea uma!"
+  "welcome": "Ua talia mea uma!",
+  "avm_t": "AshikaVM: o se Linux atoa i totonu o se pusa (container)",
+  "avm_p": "E fa'agaoioi Ubuntu, Debian, Alpine ma isi faiga Linux e silia ma le 20 e pei o le root i totonu o le pusa o se game panel, e aunoa ma le KVM. O le fa'avae lea o fuafuaga VPS a le ASHIKA Network.",
+  "avm_points": [
+    "**Silia ma le 20 Linux**: fa'apipi'i pe sui mai le panel",
+    "**SSH, systemctl ma se desktop**: Xfce e ala i le VNC, sa'o i le browser",
+    "**Backup e aunoa ma le taofia**, ma le sudo mo tagata e te fa'aopoopoina"
+  ]
 }
