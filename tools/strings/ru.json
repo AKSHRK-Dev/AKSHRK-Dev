@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Почта",
-  "welcome": "Пишите о чём угодно!"
+  "welcome": "Пишите о чём угодно!",
+  "avm_t": "AshikaVM: полноценный Linux внутри контейнера",
+  "avm_p": "Запускает Ubuntu, Debian, Alpine и ещё более 20 систем Linux от root внутри контейнера игровой панели, без KVM. На нём работают VPS-тарифы ASHIKA Network.",
+  "avm_points": [
+    "**Более 20 систем Linux**: установка и смена прямо из панели",
+    "**SSH, systemctl и рабочий стол**: Xfce через VNC, прямо в браузере",
+    "**Резервные копии без остановки** и sudo для добавленных пользователей"
+  ]
 }
