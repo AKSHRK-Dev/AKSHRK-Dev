@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network གི་ Discord",
   "contact_sab": "SABALISU གི་ Discord",
   "mail": "གློག་འཕྲིན།",
-  "welcome": "ག་ཅི་ཡང་ལེགས་ཤོམ་སྦེ་བསུ་ནི་ཨིན།"
+  "welcome": "ག་ཅི་ཡང་ལེགས་ཤོམ་སྦེ་བསུ་ནི་ཨིན།",
+  "avm_t": "AshikaVM: container ནང་ན་ Linux ཆ་ཚང་།",
+  "avm_p": "game panel གྱི་ container ནང་ན་ Ubuntu དང་ Debian, Alpine ལ་སོགས་པའི་ Linux ༢༠ ལས་ལྷག་ root སྦེ་ལག་ལེན་འཐབ་ཚུགས། KVM མི་དགོ། ASHIKA Network གི་ VPS འཆར་གཞི་ཚུ་ནང་ལག་ལེན་འཐབ་དོ།",
+  "avm_points": [
+    "**Linux ༢༠ ལས་ལྷག**: panel ལས་གཞི་བཙུགས་ ཡང་ན་ སོར་ཚུགས།",
+    "**SSH, systemctl དང་ desktop**: VNC བརྒྱུད་དེ་ Xfce, browser ནང་ཐད་ཀར་དུ།",
+    "**མ་བཀག་པར་ backup**, ཁྱོད་ཀྱིས་ཁ་སྐོང་འབད་མི་ལག་ལེན་པ་ཚུ་ལུ་ sudo"
+  ]
 }
