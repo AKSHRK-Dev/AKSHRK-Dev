@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Email",
-  "welcome": "Todu bienbenidu!"
+  "welcome": "Todu bienbenidu!",
+  "avm_t": "AshikaVM: un Linux kabåles gi halom container",
+  "avm_p": "Ha na' falagu i Ubuntu, Debian, Alpine yan mås ki 20 na otro Linux komo root gi halom i container un game panel, sin KVM. Este i fondasion i VPS plan siha gi ASHIKA Network.",
+  "avm_points": [
+    "**Mås ki 20 na Linux**: na' halom pat tulaika gi panel",
+    "**SSH, systemctl yan desktop**: Xfce via VNC, direkto gi browser",
+    "**Backup sin ma po'lo para**, yan sudo para i users ni un aumenta"
+  ]
 }
