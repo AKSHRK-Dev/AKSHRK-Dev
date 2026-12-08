@@ -1,6 +1,6 @@
 {
   "languages": "All {n} languages",
-  "hi": "Hi, I'm AKSHRK",
+  "hi": "Hi, I'm AKSHRK!",
   "intro": "A beginner developer. I run the server hosting service <b>ASHIKA Network</b> and the Minecraft server list <b>SABALISU</b>, and build the Minecraft server software <b>Storia</b>.",
   "about_t": "About Me",
   "about": [
@@ -32,5 +32,6 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Mail",
-  "welcome": "Anything is welcome!"
+  "welcome": "Anything is welcome!",
+  "mail_addr": "admin@ashikanw.com"
 }
