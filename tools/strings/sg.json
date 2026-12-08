@@ -32,5 +32,12 @@
   "contact_afk": "Discord ti AFK Network",
   "contact_sab": "Discord ti SABALISU",
   "mail": "Email",
-  "welcome": "Ye kûê ayeke nzönî!"
+  "welcome": "Ye kûê ayeke nzönî!",
+  "avm_t": "AshikaVM: mbeni Linux kue na yâ ti mbeni container",
+  "avm_p": "Lo yeke sara si Ubuntu, Debian, Alpine na ambeni Linux nde ahon 20 aga root na yâ ti container ti mbeni game panel, na KVM pëpe. So la lo yeke gere ti aplan ti VPS ti ASHIKA Network.",
+  "avm_points": [
+    "**Linux ahon 20**: zîa wala changé na panel",
+    "**SSH, systemctl na mbeni desktop**: Xfce na VNC, polele na yâ ti browser",
+    "**Backup sân ti kanga**, na sudo teti azo so mo zîa"
+  ]
 }
