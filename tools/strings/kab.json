@@ -32,5 +32,12 @@
   "contact_afk": "Discord n AFK Network",
   "contact_sab": "Discord n SABALISU",
   "mail": "Imayl",
-  "welcome": "Kullec ansuf yis!"
+  "welcome": "Kullec ansuf yis!",
+  "avm_t": "AshikaVM: Linux akk deg tqecwalt (container)",
+  "avm_p": "Yesselkam Ubuntu, Debian, Alpine akked ugar n 20 n yinagrawen-nniḍen n Linux am root deg tqecwalt n tfelwit n yiraren, war KVM. Fell-as i teddun yiɣawasen VPS n ASHIKA Network.",
+  "avm_points": [
+    "**Ugar n 20 n Linux**: sebded neɣ beddel seg tfelwit",
+    "**SSH, systemctl d tnarit**: Xfce s VNC, srid deg yiminig",
+    "**Aḥraz war aḥbas**, akked sudo i yiseqdacen i ternuḍ"
+  ]
 }
