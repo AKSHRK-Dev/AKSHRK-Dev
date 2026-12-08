@@ -32,5 +32,12 @@
   "contact_afk": "Discord ng AFK Network",
   "contact_sab": "Discord ng SABALISU",
   "mail": "Email",
-  "welcome": "Lahat ay malugod na tinatanggap!"
+  "welcome": "Lahat ay malugod na tinatanggap!",
+  "avm_t": "AshikaVM: isang buong Linux sa loob ng container",
+  "avm_p": "Pinapatakbo ang Ubuntu, Debian, Alpine at higit 20 pang Linux bilang root sa loob ng container ng game panel, nang walang KVM. Ito ang gamit ng mga VPS plan ng ASHIKA Network.",
+  "avm_points": [
+    "**Higit 20 Linux**: i-install o palitan mula sa panel",
+    "**SSH, systemctl at desktop**: Xfce sa VNC, diretso sa browser",
+    "**Backup nang hindi humihinto**, at sudo para sa mga user na idinagdag mo"
+  ]
 }
