@@ -33,5 +33,12 @@
   "contact_sab": "SABALISU Discord",
   "mail": "Mail",
   "welcome": "Anything is welcome!",
-  "mail_addr": "admin@ashikanw.com"
+  "mail_addr": "admin@ashikanw.com",
+  "avm_t": "AshikaVM: a whole Linux inside a container",
+  "avm_p": "Runs Ubuntu, Debian, Alpine and 20+ other Linux systems as root inside a game-panel container, without KVM. It powers the VPS plans of ASHIKA Network.",
+  "avm_points": [
+    "**20+ Linux systems**: install or switch from the panel",
+    "**SSH, systemctl and a desktop**: Xfce over VNC, right in the browser",
+    "**Backups without stopping**, and sudo for the users you add"
+  ]
 }
