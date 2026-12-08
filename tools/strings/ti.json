@@ -32,5 +32,12 @@
   "contact_afk": "ናይ AFK Network Discord",
   "contact_sab": "ናይ SABALISU Discord",
   "mail": "ኢመይል",
-  "welcome": "ኩሉ እንቋዕ ብደሓን መጸ!"
+  "welcome": "ኩሉ እንቋዕ ብደሓን መጸ!",
+  "avm_t": "AshikaVM: ኣብ ውሽጢ container ምሉእ Linux",
+  "avm_p": "ኣብ ውሽጢ container ናይ game panel Ubuntu፣ Debian፣ Alpine ከምኡ'ውን ልዕሊ 20 ካልኦት Linux ከም root የካይድ፣ ብዘይ KVM። ናይ ASHIKA Network VPS ውጥናት ኣብ ልዕሊኡ እዮም ዝሰርሑ።",
+  "avm_points": [
+    "**ልዕሊ 20 Linux**: ካብ panel ኣእቱ ወይ ቀይር",
+    "**SSH፣ systemctl ከምኡ'ውን desktop**: Xfce ብ VNC፣ ብቐጥታ ኣብ browser",
+    "**ከይጠጠወ backup**፣ ከምኡ'ውን ንዝወሰኽካዮም ተጠቀምቲ sudo"
+  ]
 }
