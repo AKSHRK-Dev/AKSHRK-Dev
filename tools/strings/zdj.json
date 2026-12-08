@@ -32,5 +32,12 @@
   "contact_afk": "Discord ya AFK Network",
   "contact_sab": "Discord ya SABALISU",
   "mail": "Barua pepe",
-  "welcome": "Kila kitu karibu!"
+  "welcome": "Kila kitu karibu!",
+  "avm_t": "AshikaVM: Linux nzima ndani ya kontena",
+  "avm_p": "Ilangaya Ubuntu, Debian, Alpine na Linux ngina zaidi ya 20 kama root ndani ya kontena ya paneli ya michezo, kayina KVM. Ndo shiyo shiwoshilio ya mipango ya VPS ya ASHIKA Network.",
+  "avm_points": [
+    "**Linux zaidi ya 20**: ika au ubadilishe kauli ya paneli",
+    "**SSH, systemctl na desktop**: Xfce na VNC, rangu ndani ya browser",
+    "**Backup kayina ukomesha**, na sudo ha wantru unaowadjaza"
+  ]
 }
