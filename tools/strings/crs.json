@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Imel",
-  "welcome": "Tou keksoz i byenvini!"
+  "welcome": "Tou keksoz i byenvini!",
+  "avm_t": "AshikaVM: en Linux konplè anndan en konteners",
+  "avm_p": "I fer marse Ubuntu, Debian, Alpine ek plis ki 20 lezot sistenm Linux konman root anndan konteners en panel zwe, san KVM. Sa i baz bann plan VPS ASHIKA Network.",
+  "avm_points": [
+    "**Plis ki 20 Linux**: enstal oubyen sanze dan panel",
+    "**SSH, systemctl ek en desktop**: Xfce par VNC, direkteman dan browser",
+    "**Backup san arete**, ek sudo pour bann itilizater ki ou azoute"
+  ]
 }
