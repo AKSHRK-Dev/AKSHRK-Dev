@@ -32,5 +32,12 @@
   "contact_afk": "Discord-ka AFK Network",
   "contact_sab": "Discord-ka SABALISU",
   "mail": "Iimayl",
-  "welcome": "Wax walba waa la soo dhoweynayaa!"
+  "welcome": "Wax walba waa la soo dhoweynayaa!",
+  "avm_t": "AshikaVM: Linux dhammaystiran oo ku jira weel (container)",
+  "avm_p": "Wuxuu ku shaqeysiiyaa Ubuntu, Debian, Alpine iyo in ka badan 20 nidaam Linux kale sida root gudaha weelka guddiga ciyaaraha, iyada oo aan KVM loo baahnayn. Waa saldhigga qorshayaasha VPS ee ASHIKA Network.",
+  "avm_points": [
+    "**In ka badan 20 Linux**: ka rakib ama ka beddel guddiga",
+    "**SSH, systemctl iyo desktop**: Xfce oo VNC ah, si toos ah browser-ka",
+    "**Kaydin aan la joojin**, iyo sudo isticmaaleyaasha aad ku darto"
+  ]
 }
