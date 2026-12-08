@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network-ip Discord-ia",
   "contact_sab": "SABALISU-p Discord-ia",
   "mail": "E-mail",
-  "welcome": "Sunik tamanik tikilluarit!"
+  "welcome": "Sunik tamanik tikilluarit!",
+  "avm_t": "AshikaVM: Linux tamakkiisoq container-ip iluani",
+  "avm_p": "Ubuntu, Debian, Alpine aamma Linux-it allat 20-t sinnerlugit root-itut game panel-ip container-iata iluani ingerlatsinnaavai, KVM-eqanngikkaluarluni. ASHIKA Network-ip VPS-iisa pilersaarutai tamatumunnga tunngaveqarput.",
+  "avm_points": [
+    "**Linux-it 20-t sinnerlugit**: panel-imit ikkussiniarit imaluunniit taarserlugit",
+    "**SSH, systemctl aamma desktop**: Xfce VNC atorlugu, browser-imi toqqaannartumik",
+    "**Unitsitsinngikkaluarluni backup**, aamma atuisunut ilanngutitannut sudo"
+  ]
 }
