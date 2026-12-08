@@ -32,5 +32,12 @@
   "contact_afk": "Discord AFK Network",
   "contact_sab": "Discord SABALISU",
   "mail": "Imèl",
-  "welcome": "Tout bagay byenveni!"
+  "welcome": "Tout bagay byenveni!",
+  "avm_t": "AshikaVM: yon Linux konplè anndan yon kontenè",
+  "avm_p": "Li fè Ubuntu, Debian, Alpine ak plis pase 20 lòt sistèm Linux mache kòm root anndan kontenè yon panèl jwèt, san KVM. Se sou li plan VPS ASHIKA Network yo mache.",
+  "avm_points": [
+    "**Plis pase 20 sistèm Linux**: enstale oswa chanje nan panèl la",
+    "**SSH, systemctl ak yon biwo**: Xfce pa VNC, dirèkteman nan navigatè a",
+    "**Sovgad san kanpe**, ak sudo pou itilizatè ou ajoute yo"
+  ]
 }
