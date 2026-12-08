@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Имэйл",
-  "welcome": "Юу ч байсан тавтай морил!"
+  "welcome": "Юу ч байсан тавтай морил!",
+  "avm_t": "AshikaVM: контейнер дотор ажилладаг бүтэн Linux",
+  "avm_p": "Тоглоомын самбарын контейнер дотор Ubuntu, Debian, Alpine зэрэг 20 гаруй Linux-ийг root эрхээр ажиллуулна. KVM шаардлагагүй. ASHIKA Network-ийн VPS үүнийг ашигладаг.",
+  "avm_points": [
+    "**20 гаруй Linux**: самбараас суулгах эсвэл солих",
+    "**SSH, systemctl ба ширээний орчин**: VNC-ээр Xfce-г шууд хөтөч дээр",
+    "**Зогсоохгүйгээр нөөцлөх**, нэмсэн хэрэглэгчдэд sudo"
+  ]
 }
