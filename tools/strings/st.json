@@ -32,5 +32,12 @@
   "contact_afk": "Discord ya AFK Network",
   "contact_sab": "Discord ya SABALISU",
   "mail": "Imeile",
-  "welcome": "Ntho e nngwe le e nngwe e a amohelwa!"
+  "welcome": "Ntho e nngwe le e nngwe e a amohelwa!",
+  "avm_t": "AshikaVM: Linux e feletseng ka hare ho container",
+  "avm_p": "E sebedisa Ubuntu, Debian, Alpine le ditsamaiso tse ding tsa Linux tse fetang 20 jwaloka root ka hare ho container ya game panel, ntle le KVM. Ke motheo wa merero ya VPS ya ASHIKA Network.",
+  "avm_points": [
+    "**Linux tse fetang 20**: kenya kapa fetola ho tswa panel",
+    "**SSH, systemctl le desktop**: Xfce ka VNC, ka kotloloho ho browser",
+    "**Backup ntle le ho emisa**, le sudo bakeng sa basebedisi bao o ba eketsang"
+  ]
 }
