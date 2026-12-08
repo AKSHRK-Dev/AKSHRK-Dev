@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Pochta",
-  "welcome": "Har qanday narsa xush kelibsiz!"
+  "welcome": "Har qanday narsa xush kelibsiz!",
+  "avm_t": "AshikaVM: konteyner ichidagi to‘liq Linux",
+  "avm_p": "O‘yin paneli konteyneri ichida Ubuntu, Debian, Alpine va yana 20 dan ortiq Linux tizimini root sifatida ishga tushiradi, KVM kerak emas. ASHIKA Network VPS tariflari shunga asoslangan.",
+  "avm_points": [
+    "**20 dan ortiq Linux**: paneldan o‘rnatish yoki almashtirish",
+    "**SSH, systemctl va ish stoli**: VNC orqali Xfce, to‘g‘ridan-to‘g‘ri brauzerda",
+    "**To‘xtatmasdan zaxira nusxa**, qo‘shgan foydalanuvchilaringiz uchun sudo"
+  ]
 }
