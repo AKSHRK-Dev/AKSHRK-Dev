@@ -32,5 +32,12 @@
   "contact_afk": "Discord-i i AFK Network",
   "contact_sab": "Discord-i i SABALISU",
   "mail": "Email",
-  "welcome": "Çdo gjë është e mirëpritur!"
+  "welcome": "Çdo gjë është e mirëpritur!",
+  "avm_t": "AshikaVM: një Linux i plotë brenda një kontejneri",
+  "avm_p": "Ekzekuton Ubuntu, Debian, Alpine dhe mbi 20 sisteme të tjera Linux si root brenda kontejnerit të një paneli lojërash, pa KVM. Mbi të punojnë planet VPS të ASHIKA Network.",
+  "avm_points": [
+    "**Mbi 20 sisteme Linux**: instalo ose ndrysho nga paneli",
+    "**SSH, systemctl dhe desktop**: Xfce përmes VNC, drejtpërdrejt në shfletues",
+    "**Kopje rezervë pa ndalur** dhe sudo për përdoruesit që shton"
+  ]
 }
