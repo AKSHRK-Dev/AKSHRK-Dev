@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ E dua na open-source fork ni Folia me baleta na Minecraft 26.3. Ena **Storia Clu
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: e dua na Linux taucoko e loma ni dua na container
+
+E vakacakacataka na Ubuntu, Debian, Alpine kei na Linux tale e sivia na 20 me vaka na root e loma ni container ni dua na game panel, ka sega ni gadrevi na KVM. Oqo na yavu ni veiparokaramu VPS ni ASHIKA Network.
+
+- **E sivia na 20 na Linux**: vakacuruma se veisautaka mai na panel
+- **SSH, systemctl kei na desktop**: Xfce ena VNC, vakadodonu ena browser
+- **Backup ka sega ni vakacegui**, kei na sudo me baleti ira na vakayagataka o vakuria
+
+| | |
+|---|---|
+| Source code | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>

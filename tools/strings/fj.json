@@ -32,5 +32,12 @@
   "contact_afk": "Discord ni AFK Network",
   "contact_sab": "Discord ni SABALISU",
   "mail": "Imeli",
-  "welcome": "E ciqomi vinaka na ka kece!"
+  "welcome": "E ciqomi vinaka na ka kece!",
+  "avm_t": "AshikaVM: e dua na Linux taucoko e loma ni dua na container",
+  "avm_p": "E vakacakacataka na Ubuntu, Debian, Alpine kei na Linux tale e sivia na 20 me vaka na root e loma ni container ni dua na game panel, ka sega ni gadrevi na KVM. Oqo na yavu ni veiparokaramu VPS ni ASHIKA Network.",
+  "avm_points": [
+    "**E sivia na 20 na Linux**: vakacuruma se veisautaka mai na panel",
+    "**SSH, systemctl kei na desktop**: Xfce ena VNC, vakadodonu ena browser",
+    "**Backup ka sega ni vakacegui**, kei na sudo me baleti ira na vakayagataka o vakuria"
+  ]
 }
