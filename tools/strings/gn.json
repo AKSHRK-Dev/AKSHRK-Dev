@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network Discord",
   "contact_sab": "SABALISU Discord",
   "mail": "Correo",
-  "welcome": "Opa mbaʼe ou porã!"
+  "welcome": "Opa mbaʼe ou porã!",
+  "avm_t": "AshikaVM: peteĩ Linux opaite container ryepýpe",
+  "avm_p": "Omboguata Ubuntu, Debian, Alpine ha hetave 20 Linux ambue root ramo peteĩ game panel container ryepýpe, KVM'ỹre. Ko'ápe oñemopyenda ASHIKA Network VPS.",
+  "avm_points": [
+    "**Hetave 20 Linux**: emoĩ térã emoambue panel guive",
+    "**SSH, systemctl ha desktop**: Xfce VNC rupi, navegador-pe voi",
+    "**Backup ojejoko'ỹre**, ha sudo umi usuario remoĩvape g̃uarã"
+  ]
 }
