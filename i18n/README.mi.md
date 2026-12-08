@@ -13,6 +13,7 @@
   <a href="https://minecrafts.jp"><img src="https://img.shields.io/badge/SABALISU-minecrafts.jp-E63E3E?style=for-the-badge" alt="SABALISU"></a>
   <a href="https://storiamc.com"><img src="https://img.shields.io/badge/Storia-storiamc.com-1B60A6?style=for-the-badge" alt="Storia"></a>
   <a href="https://4l.vc"><img src="https://img.shields.io/badge/4l.vc-URL%20shortener-FF4D17?style=for-the-badge" alt="4l.vc"></a>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/badge/AshikaVM-Linux%20in%20a%20container-2E7D5B?style=for-the-badge" alt="AshikaVM"></a>
 </p>
 
 ---
@@ -75,6 +76,24 @@ He peka puna tuwhera o Folia mō Minecraft 26.3. Mā te **Storia Cluster**, ka t
 <p>
   <a href="https://github.com/AKSHRK-Dev/Storia/releases/latest"><img src="https://img.shields.io/github/v/release/AKSHRK-Dev/Storia?style=flat-square&label=Storia&color=1B60A6" alt="Storia release"></a>
   <a href="https://github.com/AKSHRK-Dev/Storia"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/Storia?style=flat-square&color=1B60A6" alt="Stars"></a>
+</p>
+
+<br>
+
+### AshikaVM: he Linux katoa i roto i tētahi ipu
+
+Ka whakahaere i a Ubuntu, Debian, Alpine me ētahi atu pūnaha Linux neke atu i te 20 hei root i roto i te ipu o tētahi papa tākaro, kāore he KVM. Ko tēnei te tūāpapa o ngā mahere VPS a ASHIKA Network.
+
+- **Neke atu i te 20 pūnaha Linux**: tāutaina, panonitia rānei mai i te papa
+- **SSH, systemctl me tētahi papamahi**: Xfce mā te VNC, i roto tonu i te pūtirotiro
+- **Ngā tārua haumaru me te kore e whakamutu**, me te sudo mō ngā kaiwhakamahi ka tāpirihia e koe
+
+| | |
+|---|---|
+| Waehere pūtake | https://github.com/AKSHRK-Dev/AshikaVM |
+
+<p>
+  <a href="https://github.com/AKSHRK-Dev/AshikaVM"><img src="https://img.shields.io/github/stars/AKSHRK-Dev/AshikaVM?style=flat-square&color=2E7D5B" alt="Stars"></a>
 </p>
 
 <br>

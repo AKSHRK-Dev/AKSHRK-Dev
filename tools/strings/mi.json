@@ -32,5 +32,12 @@
   "contact_afk": "Te Discord o AFK Network",
   "contact_sab": "Te Discord o SABALISU",
   "mail": "Īmēra",
-  "welcome": "Nau mai ki ngā mea katoa!"
+  "welcome": "Nau mai ki ngā mea katoa!",
+  "avm_t": "AshikaVM: he Linux katoa i roto i tētahi ipu",
+  "avm_p": "Ka whakahaere i a Ubuntu, Debian, Alpine me ētahi atu pūnaha Linux neke atu i te 20 hei root i roto i te ipu o tētahi papa tākaro, kāore he KVM. Ko tēnei te tūāpapa o ngā mahere VPS a ASHIKA Network.",
+  "avm_points": [
+    "**Neke atu i te 20 pūnaha Linux**: tāutaina, panonitia rānei mai i te papa",
+    "**SSH, systemctl me tētahi papamahi**: Xfce mā te VNC, i roto tonu i te pūtirotiro",
+    "**Ngā tārua haumaru me te kore e whakamutu**, me te sudo mō ngā kaiwhakamahi ka tāpirihia e koe"
+  ]
 }
