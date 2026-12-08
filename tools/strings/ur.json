@@ -32,5 +32,12 @@
   "contact_afk": "AFK Network کا Discord",
   "contact_sab": "SABALISU کا Discord",
   "mail": "ای میل",
-  "welcome": "ہر چیز خوش آمدید ہے!"
+  "welcome": "ہر چیز خوش آمدید ہے!",
+  "avm_t": "AshikaVM: کنٹینر کے اندر مکمل Linux",
+  "avm_p": "گیم پینل کے کنٹینر کے اندر Ubuntu، Debian، Alpine اور 20 سے زیادہ Linux سسٹمز کو root کے طور پر چلاتا ہے، KVM کے بغیر۔ ASHIKA Network کے VPS پلان اسی پر چلتے ہیں۔",
+  "avm_points": [
+    "**20 سے زیادہ Linux**: پینل سے انسٹال یا تبدیل کریں",
+    "**SSH، systemctl اور ڈیسک ٹاپ**: VNC پر Xfce، سیدھا براؤزر میں",
+    "**رُکے بغیر بیک اپ**، اور شامل کیے گئے صارفین کے لیے sudo"
+  ]
 }
